@@ -1,0 +1,40 @@
+name: Mixalmix
+version: 5.1.0
+main: mm.MultiMode
+api-version: '1.18'
+commands:
+  mm: {aliases: [mixalmix]}
+  bw: {}
+  sv: {}
+  lobby: {aliases: [spawn, hub]}
+  ah: {}
+  shop: {}
+  sell: {}
+  bal: {aliases: [balance]}
+  pay: {}
+  sethome: {}
+  home: {}
+  daily: {}
+  tpa: {}
+  tpaccept: {}
+  menu: {}
+  board: {}
+  rtp: {}
+  slobby: {}
+  stats: {}
+  top: {}
+  key: {}
+  back: {}
+  ec: {}
+  craft: {}
+  trash: {}
+  hat: {}
+  crate: {}
+  gear: {}
+  ce: {}
+  map: {}
+  etable: {}
+  sb: {aliases: [skyblock]}
+  holo: {aliases: [hologram]}
+permissions:
+  mixalmix.admin: {default: op}
